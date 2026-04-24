@@ -1,0 +1,8 @@
+{
+  "name": "QUATS.AI Voice Agent",
+  "description": "Advanced multi-lingual AI voice agent with real-time sentiment analysis and responsive visualizer.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
