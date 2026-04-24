@@ -11,9 +11,9 @@ export function AIVoiceAgent() {
   const isListening = isConnected && !isSpeaking;
 
   return (
-    <div className="h-screen w-full bg-[#050505] text-[#f0f0f0] font-[Helvetica_Neue,Arial,sans-serif] overflow-hidden flex flex-col">
+    <div className="h-[100dvh] w-full bg-[#050505] text-[#f0f0f0] font-[Helvetica_Neue,Arial,sans-serif] overflow-hidden flex flex-col">
       {/* Header */}
-      <header className="h-[60px] px-10 flex items-center justify-between border-b border-white/10 bg-[#0a0a0a]/80 shrink-0">
+      <header className="h-[60px] px-5 lg:px-10 flex items-center justify-between border-b border-white/10 bg-[#0a0a0a]/80 shrink-0">
         <div>
           <span className="font-extrabold text-lg tracking-tight">
             QUATS<span className="text-blue-500">.AI</span>
@@ -28,10 +28,10 @@ export function AIVoiceAgent() {
       </header>
 
       {/* Main Grid */}
-      <main className="flex-1 min-h-0 grid grid-cols-1 lg:grid-cols-[280px_1fr_280px] gap-5 p-5">
+      <main className="flex-1 min-h-0 overflow-y-auto grid grid-cols-1 lg:grid-cols-[280px_1fr_280px] gap-5 p-4 lg:p-5 pb-20 lg:pb-5">
         
         {/* Left Card: Status / Context */}
-        <div className="bg-[#121212] border border-white/10 rounded-2xl p-5 flex flex-col gap-4">
+        <div className="bg-[#121212] border border-white/10 rounded-2xl p-5 flex flex-col gap-4 order-2 lg:order-1">
           <div className="text-[11px] uppercase tracking-widest text-white/50 font-bold">System Context</div>
           
           <div className="flex flex-col gap-1 pb-3 border-b border-white/10">
@@ -69,7 +69,7 @@ export function AIVoiceAgent() {
         </div>
 
         {/* Center: Orb Visualizer */}
-        <div className="flex flex-col items-center justify-center relative">
+        <div className="flex flex-col items-center justify-center relative min-h-[350px] lg:min-h-0 order-1 lg:order-2">
           <div className="relative w-[220px] h-[220px] flex items-center justify-center">
             {/* Outer glowing orb */}
             <motion.div 
@@ -156,7 +156,7 @@ export function AIVoiceAgent() {
         </div>
 
         {/* Right Card: Sentiment & Langs */}
-        <div className="bg-[#121212] border border-white/10 rounded-2xl p-5 flex flex-col">
+        <div className="bg-[#121212] border border-white/10 rounded-2xl p-5 flex flex-col order-3 lg:order-3">
           <div className="text-[11px] uppercase tracking-widest text-white/50 font-bold mb-4">Sentiment Analysis</div>
           
           <div className="bg-white/5 p-4 rounded-xl">
